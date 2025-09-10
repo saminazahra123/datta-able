@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        #full-body{
+            display: flex;
+            width: 100%;
+        }
+        #side-bar img{
+            height: 40px;
+            margin: 20px 40px 20px 20px;
+        }
+        #side-bar{
+            background-color: #2a3749;
+            padding-left: 25px;
+            height: 100vh;
+            width: 27%;
+        }
+        #side-bar p{
+            color: white;
+            font-size: 12px;
+        }
+        #side-bar a{
+            
+            color: rgb(206, 206, 206);
+            text-decoration: none;
+        }
+        #side-bar a i{
+            margin-right: 15px;
+            margin-bottom: 15px;
+            font-size: 12px;
+        }
+        #right{
+            width: 85%;
+            font-family: sans-serif;
+            background-color: rgb(220, 230, 230);
+            height: 100vh;
+        }
+        #header{
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 20px 20px 20px;
+        }
+        #header i{
+            font-size: 22px;
+            color: rgb(107, 107, 107);
+        }
+         #hero-section{
+            position: scroll;
+            overflow-y: hidden;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        .main-heading a{
+            text-decoration: none;
+            color: black;
+        }
+        .main-heading{
+            padding-left: 29px;
+        }
+        .main-heading p a{
+            color: gray;
+        }
+        .main{
+            height: 150px;
+            margin: 28px;
+            background-color: white;
+            padding: 20px;
+        }
+        @media screen and (min-width:250px) and (max-width:800px){
+        #side-bar{
+            display: none;
+        }
+        #right{
+            width: 100%;
+        }
+        }
+    </style>
+</head>
+<body>
+    <section id="full-body">
+        <section id="side-bar">
+            <img src="logo-removebg-preview.png" alt="">
+            <div class="side-bar-text">
+                <p>NAVIGATION</p><br>
+                <a href="/dattable.html"><i class="fa-regular fa-house"></i>Dashboard</a><br><br>
+                <p>UI COMPONENTS</p><br><br>
+                <a href="/color.html"><i class="fa-solid fa-pen-to-square"></i>Color</a><br>
+                <a href="/Typography.html"><i class="fa-solid fa-t"></i>Typography</a><br>
+                <a href="/icons.html"><i class="fa-solid fa-feather"></i>Icons</a><br><br>
+                <p>PAGES</p><br><br>
+                <a href="/login.html"><i class="fa-solid fa-lock"></i>Login</a><br><br>
+                <a href="/register.html"><i class="fa-solid fa-user-plus"></i></i>Register</a><br><br>
+                <p>OTHER</p><br>
+                <a href="#"><i class="fa-solid fa-align-right"></i>Menu levels</a><br>
+                <a href="/samplepage.html"><i class="fa-solid fa-file"></i></i>Sample page</a><br>
+            </div>
+        </section>
+        <section id="right">
+            <section id="header">
+                <div class="header-left">
+                    <a href="/bar.html"><i class="fa-solid fa-bars"></i></a>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="header-right">
+                    <i class="fa-solid fa-sun"></i>
+                    <i class="fa-solid fa-gear"></i>
+                    <i class="fa-solid fa-bell"></i>
+                    <i class="fa-solid fa-user"></i>
+                </div>
+            </section>
+            <section id="herosection">
+                <div class="main-heading">
+                    <p>Sample page</p><br>
+                    <p><a href="#">Home</a><i class="fa-solid fa-caret-right"></i> <a href="#">Other</a> <i class="fa-solid fa-caret-right"></i><a href="#">Sample Page</a></p>
+                </div>
+                <div class="main">
+                    <br><h1>Hello card</h1> <br><hr><br>
+                </div>
+            </section>
+        </section>
+    </section>
+</body>
+</html>

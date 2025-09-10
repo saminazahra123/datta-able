@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        #full-body{
+            display: flex;
+            width: 100%;
+        }
+        #right{
+            width:100%;
+            font-family: sans-serif;
+            background-color: rgb(220, 230, 230);
+
+        }
+        #header{
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(220, 230, 230);
+            padding: 20px 20px 20px 20px;
+
+        }
+        #header i{
+            font-size: 23px;
+            color: rgb(116, 116, 116);
+        }
+        #main{
+            background-color: rgb(220, 230, 230);
+
+        }
+        #herosection{
+            position: scroll;
+            overflow-y: hidden;
+            padding: 10px;
+            /* margin-top: 10px; */
+        }
+        .main-heading a{
+            text-decoration: none;
+            color: black;
+        }
+        .main-heading{
+            padding-bottom: 20px;
+            padding-left: 69px;
+            padding-top: 15px;
+        }
+        .container{
+            display: flex;
+            justify-content: space-around;
+            padding-bottom: 20px;
+        }
+        .container2{
+            display: flex;
+            justify-content: space-around;
+            padding-bottom: 20px;
+        }
+        .box1{
+            width: 30%;
+            padding: 25px;
+            background-color: white;
+
+        }
+        .box1 p{
+            font-size: 20px;
+        }
+        .box1 h4{
+            font-size: 21px;
+        }
+        .box2 p{
+            font-size: 20px;
+        }
+        .box2 h4{
+            font-size: 21px;
+        }
+        .box2{
+            width: 30%;
+            padding: 25px;
+            background-color: white;
+        }
+        .box2 i{
+            color: rgb(204, 55, 55);
+            margin-top: 5px;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+        .box-left{
+            margin-right: 20px;
+        }
+        .box1 i{
+            color: rgb(44, 206, 44);
+            margin-top: 5px;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+        .box-left, .box-right{
+            display: inline-block;
+        }
+        .boxleft, .boxright{
+            display: inline-block;
+        }
+        .boxleft{
+            margin-right: 5px;
+        }
+        .boxright{
+            margin-left: 30px;
+        }
+        .box-right{
+            margin-left: 50px;
+        }
+        .box-left{
+            margin-right: 100px;
+        }
+        .box3{
+            width: 30%;
+            padding: 25px;
+            background-color: white;
+            margin-left: 0px
+        }
+        .top{
+            display: flex;
+            justify-content: space-between;
+        }
+        .box4{
+            width: 30%;
+            padding: 25px;
+            background-color: white;
+            margin-left: 0px
+        }
+        .box3 i{
+            color: blue;
+            font-size: 32px;
+            margin: 0px 20px 15px 0px;
+        }
+        .box4 i{
+            color: red;
+            font-size: 32px;
+            margin: 0px 20px 8px 0px;
+        }
+        .box3 a{
+            color: rgb(15, 94, 15);
+            text-decoration: none;
+        }
+        .box4 a{
+            color: rgb(44, 6, 44);
+            text-decoration: none;
+        }
+        .bottom{
+            display: flex;
+            justify-content: space-between;
+            gap: 19px;
+        }
+        .recent-box{
+            display: flex;
+            width: 100%;
+        }
+         .paragraph{
+            display: flex;
+         }
+        .img img{
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+        }
+
+        .rating-box {
+            background: #f9fcff;
+            padding: 10px;
+            border-radius: 8px;
+            font-family: sans-serif;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .overall-rating {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .overall-rating h1 {
+            font-size: 41px;
+            margin: 0;
+            color: #222;
+        }
+
+        .overall-rating span i{
+            color: gold;
+            font-size: 24px;
+        }
+        .star-row span i{
+            color: gold;
+            font-size: 25px;
+        }
+        .rating-change {
+            color: green;
+            font-size: 14px;
+        }
+        .info{
+            display: flex;
+            justify-content: space-between;
+        }
+        .rating-breakdown {
+            margin-top: 20px;
+        }
+        .star-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 29px;
+            color: #555;
+            gap: 15px;
+        }
+
+        .bar {
+            flex: 1;
+            height: 10px;
+            background: #e5f3fb;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .fillcont{
+            flex: 1;
+            height: 10px;
+            background: #e5f3fb;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .boxfill{
+            height: 100%;
+            background: linear-gradient(to right, #00c9a7, #92fe9d);
+            border-radius: 4px;
+        }
+        .fill {
+            height: 100%;
+            background: linear-gradient(to right, #00c9a7, #92fe9d);
+            border-radius: 4px;
+        }
+        .user-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 11px;
+            border-bottom: 1px solid #eee;
+            width: 779px;
+            /* margin: 2px auto; */
+        }
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            /* background-color: #ccc; */
+            overflow: hidden;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .name-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .name-text strong {
+            font-size: 14px;
+        }
+
+        .name-text span {
+            font-size: 12px;
+            color: gray;
+        }
+
+        .status-time {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .dot.green {
+            background-color: green;
+        }
+
+        .dot.red {
+            background-color: red;
+        }
+        .rating-change i{
+            color: rgb(14, 151, 14);
+        }
+        .time-text {
+            font-size: 12px;
+            color: gray;
+        }
+
+        .btns {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .btn.reject {
+            background-color: #e0c7ff;
+            color: #333;
+        }
+        .btn.approve {
+            background-color: #00e2ff;
+            color: white;
+        }
+        #main-last {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            padding: 20px;
+            /* width: 100%; */
+            width: 100%;
+        }
+        .innerchild{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+
+        .rating {
+            width: 100%;
+            /* padding: 20px; */
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-around;
+            /* align-items: center; */
+            margin-left: 0px;
+            gap: 50px;
+        }
+        .rating-box{
+            width: 410px;
+            margin-left: 10px;
+            margin-right: 0px;
+        }
+        .recents {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-right: 0px;
+            /* width: 800px; */
+        }
+        /* @media screen and  (min-width:1140px) and (max-width:1160px){
+         .user-row{
+            width: 30%;
+         }
+         .rating-box{
+            width: 60%;
+         }
+         #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        } */
+        
+        @media screen and  (min-width:230px) and (max-width:580px){
+        #right{
+            width: 100%;
+        }
+        .container{
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+        }
+        .container2{
+            flex-direction: column;
+            gap: 30px;
+            align-items: center;
+        }
+        .box1{
+            width: 85%;
+            padding: 25px;
+            background-color: white;
+        }
+        .box2{
+            width: 85%;
+            padding: 25px;
+            background-color: white;
+        }
+        .box-right{
+            margin-right: 0px;
+            margin-left: 0px;
+        }
+        .box-left{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box3{
+            width: 85%;
+            padding: 25px;
+            background-color: white;
+        }
+        .box4{
+            width: 85%;
+            padding: 25px;
+            background-color: white;
+        }
+        .user-row {
+            width: 500px;
+            /* margin: 2px auto; */
+        }
+        #main-last{
+            width: 100%;
+        }
+        .rating {
+            width: 100%;
+            gap: 10px;
+            flex-direction: column;
+        }
+        .rating-box{
+            width: 270px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 47px;
+        }
+        .recents{
+            position: scroll;
+            width: 270px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 47px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:300px) and (max-width:344px){
+        .rating-box{
+            width: 300px;
+            margin-right: 0px;
+            margin-right: 10px;
+            margin-left: 47px;
+
+        }
+        .recents{
+            position: scroll;
+            width: 300px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 47px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        
+        }
+        @media screen and  (min-width:344px) and (max-width:364px){
+        .rating-box{
+            width: 285px;
+            margin-right: 0px;
+            margin-right: 10px;
+            margin-left: 10px;
+        }
+        .recents{
+            position: scroll;
+            width: 285px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:364px) and (max-width:400px){
+        .rating-box{
+            width: 300px;
+            margin-right: 0px;
+            margin-right: 10px;
+            margin-left: 24px;
+        }
+        .recents{
+            position: scroll;
+            width: 300px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 24px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:400px) and (max-width:500px){
+        .rating-box{
+            width: 330px;
+            margin-right: 0px;
+            margin-right: 10px;
+            margin-left: 25px;
+        }
+        .recents{
+            position: scroll;
+            width: 330px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 25px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:500px) and (max-width:540px){
+        .rating-box{
+            width: 440px;
+            margin-right: 0px;
+            margin-right: 10px;
+            margin-left: 30px;
+        }
+        .recents{
+            position: scroll;
+            width: 440px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 30px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }  
+        }
+        @media screen and  (min-width:750px) and (max-width:768px){
+        .rating-box{
+            width: 220px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .box-left{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box-right{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .recents{
+            position: scroll;
+            width: 340px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:768px) and (max-width:820px){
+            .rating-box{
+            width: 230px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .recents{
+            position: scroll;
+            width: 485px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        .box-left{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box-right{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+         @media screen and  (min-width:750px) and (max-width:768px){
+        .rating-box{
+            width: 220px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 0px;
+        }
+        .recents{
+            position: scroll;
+            width: 455px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        .box-left{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box-right{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:830px) and (max-width:853px){
+        .box-right{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box-left{
+            margin-right: 0px;
+            margin-left: 0px;
+        }
+        .rating-box{
+            width: 250px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .recents{
+            position: scroll;
+            width: 520px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        .rating{
+            gap: 20px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:900px) and (max-width:919px){
+        .rating-box{
+            width: 270px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .recents{
+            position: scroll;
+            width: 565px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        .rating{
+            gap: 20px;
+        }
+        .box-left{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        .box-right{
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        
+        @media screen and  (min-width:1024px) and (max-width:1280px){
+        .rating-box{
+            width: 380px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .recents{
+            position: scroll;
+            width: 780px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+        @media screen and  (min-width:1000px) and (max-width:1024px){
+            .box-right{
+                margin-left: 0px;
+                margin-right: 0px;
+            }
+        .rating-box{
+            width: 290px;
+            margin-right: 0px;
+            margin-right: 0px;
+            margin-left: 4px;
+        }
+        .recents{
+            position: scroll;
+            width: 620px;
+            overflow-x: auto;
+            padding: 10px;
+            margin-top: 10px;
+            margin-left: 0px;
+            margin-right: 10px;
+        }
+        #hero-section{
+            overflow-y: hidden;
+            padding: 10px;
+            height: 100%;
+            margin-top: 10px;
+        }
+        }
+
+        .boxright p{
+            line-height: 22px;
+        }
+    </style>
+</head>
+<body>
+    <section id="header">
+        <div class="header-left">
+            <a href="/dattable.html"><i class="fa-solid fa-bars"></i></a>
+                <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="header-right">
+            <i class="fa-solid fa-sun"></i>
+            <i class="fa-solid fa-gear"></i>
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </section>
+    <section id="main">
+        <section id="herosection">
+            <div class="main-heading">
+                <h3>Default</h3><br>
+                <p><a href="#">Home</a><i class="fa-solid fa-caret-right"></i> <a href="#">Dashedbord</a> <i class="fa-solid fa-caret-right"></i><a href="#">Default</a></p>
+            </div>
+            <div class="boxes">
+                <div class="container">
+                    <div class="box1">
+                        <p>Daily Sales</p><br>
+                        <div class="info">
+                            <div class="box-left">
+                                <h1><i class="fa-solid fa-arrow-up"></i>$249.95</h1>
+                            </div>
+                            <div class="box-right">
+                                <h4>67%</h4>
+                            </div>
+                        </div>
+                        <br><br>
+                            <div class="fillcont">
+                                <div class="boxfill" style="width: 60%;"></div>
+                            </div>
+                    </div>
+                    <div class="box2">
+                        <p>Monthly Sales</p><br>
+                        <div class="info">
+                            <div class="box-left">
+                                <h1><i class="fa-solid fa-arrow-up"></i>$2.942.32</h1>
+                            </div>
+                            <div class="box-right">
+                                <h4>36%</h4>
+                            </div>
+                        </div>
+                        <br><br>
+                            <div class="fillcont">
+                                <div class="boxfill" style="width: 33%;"></div>
+                            </div>
+                    </div>
+                    <div class="box1">
+                        <p>Yearly Sales</p><br>
+                        <div class="info">
+                            <div class="box-left">
+                                <h1><i class="fa-solid fa-arrow-up"></i>$8.638.32</h1>
+                            </div>
+                            <div class="box-right">
+                                <h4>80%</h4>
+                            </div>
+                        </div>
+                        <br><br>
+                            <div class="fillcont">
+                                <div class="boxfill" style="width: 80%;"></div>
+                            </div>
+                    </div>
+                </div>
+                <div class="container2">
+                    <div class="box3">
+                        <div class="top">
+                            <div class="boxleft">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+                            <div class="boxright">
+                                <h2>12,281</h2>
+                                <p><a href="#">+7.2%</a>Total Likes</p>
+                            </div>
+                        </div><br><br>
+                        <div class="bottom">
+                            <div class="bottom-left">
+                                <p>target:35,098</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="bottom-right">
+                                <p>Duration:350</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 60%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box3">
+                        <div class="top">
+                            <div class="boxleft">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+                            <div class="boxright">
+                                <h2>11,200</h2>
+                                <p><a href="#">+6.2%</a>Total Likes</p>
+                            </div>
+                        </div><br><br>
+                        <div class="bottom">
+                            <div class="bottom-left">
+                                <p>target:35,098</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 50%;"></div>
+                                </div>
+                            </div>
+                            <div class="bottom-right">
+                                <p>Duration:350</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box4">
+                        <div class="top">
+                            <div class="boxleft">
+                                <i class="fa-brands fa-google-plus-g"></i>
+                            </div>
+                            <div class="boxright">
+                                <h2>10,500</h2>
+                                <p><a href="#">+5.9%</a>Total Likes</p>
+                            </div>
+                        </div><br><br>
+                        <div class="bottom">
+                            <div class="bottom-left">
+                                <p>target:35,098</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 60%;"></div>
+                                </div>
+                            </div>
+                            <div class="bottom-right">
+                                <p>Duration:350</p><br>
+                                <div class="fillcont">
+                                    <div class="boxfill" style="width: 30%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="main-last">
+            <div class="innerchild">    
+                <div class="rating">
+                    <div class="rating-box">
+                    <br><h2>Rating</h2><br><br><hr><br>
+                        <div class="overall-rating">
+                            <h1>4.7 <span><i class="fa-solid fa-star"></i></span></h1>
+                        <div class="rating-change">0.4 <i class="fa-solid fa-caret-up"></i></div>
+                    </div>
+
+                    <div class="rating-breakdown">
+                        <div class="star-row">
+                            <span><i class="fa-solid fa-star"></i> 5</span>
+                            <div class="bar">
+                                <div class="fill" style="width: 80%;"></div>
+                            </div>
+                                <span>384</span>
+                            </div>
+                        <div class="star-row">
+                            <span><i class="fa-solid fa-star"></i> 4</span>
+                            <div class="bar">
+                                <div class="fill" style="width: 60%;"></div>
+                            </div>
+                            <span>145</span>
+                        </div>
+                        <div class="star-row">
+                            <span><i class="fa-solid fa-star"></i> 3</span>
+                            <div class="bar">
+                                <div class="fill" style="width: 30%;"></div>
+                            </div>
+                                <span>24</span>
+                        </div>
+                        <div class="star-row">
+                            <span><i class="fa-solid fa-star"></i> 2</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 10%;"></div>
+                                </div>
+                            <span>1</span>
+                        </div>
+                        <div class="star-row">
+                            <span>
+                                <i class="fa-solid fa-star"></i> 1
+                            </span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 5%;"></div>
+                                </div>
+                            <span>0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recents">
+                    <br><h2>Recent Users</h2><br><br><hr><br>
+                    <div class="user-row">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <img src="Image (2).png" alt="User">
+                            </div>
+                            <div class="name-text">
+                                <strong>Isabella Christensen</strong>
+                                <span>Lorem Ipsum is simply dummy text of...</span>
+                            </div>
+                        </div>
+                        <div class="status-time">
+                            <div class="dot green"></div>
+                                <span class="time-text">11 MAY 12:56</span>
+                        </div>
+                        <div class="btns">
+                            <button class="btn reject">Reject</button>
+                            <button class="btn approve">Approve</button>
+                        </div>
+                    </div>
+
+                    <div class="user-row">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <img src="Image (3).png" alt="User">
+                            </div>
+                            <div class="name-text">
+                                <strong>Isabella Christensen</strong>
+                                <span>Lorem Ipsum is simply dummy text of...</span>
+                            </div>
+                        </div>
+                        <div class="status-time">
+                            <div class="dot green"></div>
+                                <span class="time-text">11 MAY 12:56</span>
+                        </div>
+                        <div class="btns">
+                            <button class="btn reject">Reject</button>
+                            <button class="btn approve">Approve</button>
+                        </div>
+                    </div>
+
+                    <div class="user-row">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <img src="Image (4).png" alt="User">
+                            </div>
+                            <div class="name-text">
+                                <strong>Isabella Christensen</strong>
+                                <span>Lorem Ipsum is simply dummy text of...</span>
+                            </div>
+                        </div>
+                        <div class="status-time">
+                            <div class="dot green"></div>
+                                <span class="time-text">11 MAY 12:56</span>
+                        </div>
+                        <div class="btns">
+                            <button class="btn reject">Reject</button>
+                            <button class="btn approve">Approve</button>
+                        </div>
+                    </div>
+
+                    <div class="user-row">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <img src="Image (2).png" alt="User">
+                            </div>
+                            <div class="name-text">
+                                <strong>Isabella Christensen</strong>
+                                <span>Lorem Ipsum is simply dummy text of...</span>
+                            </div>
+                        </div>
+                        <div class="status-time">
+                            <div class="dot green"></div>
+                                <span class="time-text">11 MAY 12:56</span>
+                        </div>
+                        <div class="btns">
+                            <button class="btn reject">Reject</button>
+                            <button class="btn approve">Approve</button>
+                        </div>
+                    </div>
+
+                    <div class="user-row">
+                        <div class="user-info">
+                            <div class="avatar">
+                                <img src="Image (4).png" alt="User">
+                            </div>
+                            <div class="name-text">
+                                <strong>Isabella Christensen</strong>
+                                <span>Lorem Ipsum is simply dummy text of...</span>
+                            </div>
+                        </div>
+                        <div class="status-time">
+                            <div class="dot green"></div>
+                                <span class="time-text">11 MAY 12:56</span>
+                        </div>
+                        <div class="btns">
+                            <button class="btn reject">Reject</button>
+                            <button class="btn approve">Approve</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+</body>
+</html>
